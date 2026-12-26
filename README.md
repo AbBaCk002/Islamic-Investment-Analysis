@@ -17,6 +17,7 @@ Data cleaning and financial analysis portfolio — Python/Pandas & SQL, applied 
   559-sheet client archive (data not shared for confidentiality), 
   identifying 26 duplicate entries and 72 non-standard sheets.)
 - **Portfolio 14** — Retail Sales Analytics System (SQL + Python): relational database (4 tables, ~3,700 records) answering real business questions via CTEs and Window Functions (LAG, RANK, PARTITION BY)
+- **Portfolio 16** — End-to-end Sharia screening and risk tool: AAOIFI SS21 ratios from SEC 10-K data, margin of safety, merged with price risk (volatility, max drawdown) and ranked by ROE, P/E, margin and volatility (`Portfolio-16/`)
 
 ## Skills Demonstrated
 
