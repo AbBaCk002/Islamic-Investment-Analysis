@@ -46,7 +46,9 @@ Ranking of the three that passed (lower is better): AAPL 1.25, MSFT 2.00, NVDA 2
 - The risk window (2023-10 to 2026-10) extends beyond the 2025 balance-sheet dates used for the screening.
 
 ## Sample output
-      Ticker Tier  ROE_pct  PE_Ratio  Final_Score
+```
+  Ticker Tier  ROE_pct  PE_Ratio  Final_Score
 0   AAPL    B   151.91     34.18         1.25
 1   MSFT    B    29.65     36.47         2.00
 2   NVDA    B    91.87     48.51         2.75
+```
