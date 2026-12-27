@@ -43,6 +43,7 @@ Ranking of the three that passed (lower is better): AAPL 1.25, MSFT 2.00, NVDA 2
 - Apple's ROE is inflated by share buybacks. Equal weights are an assumption, not a recommendation.
 - Based on the 2004 edition of the standard. Later amendments are not applied
   (they reportedly changed the non-monetary asset test).
+- The risk window (2023-10 to 2026-10) extends beyond the 2025 balance-sheet dates used for the screening.
 
 ## Sample output
       Ticker Tier  ROE_pct  PE_Ratio  Final_Score
