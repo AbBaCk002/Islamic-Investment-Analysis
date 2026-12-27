@@ -88,3 +88,5 @@ passed['Vol_rank'] = passed['Annualized Volatility (%)'].rank(ascending=True)
 passed['Final_Score'] = (passed['ROE_rank'] + passed['PE_rank'] + passed['Margin_rank'] + passed['Vol_rank']) / 4
 
 passed['Score_margin_x2'] = (passed['ROE_rank'] + passed['PE_rank'] + 2 * passed['Margin_rank'] + passed['Vol_rank']) / 5
+
+print(passed[['Ticker', 'Tier', 'ROE_pct', 'PE_Ratio', 'Final_Score']].sort_values('Final_Score'))
