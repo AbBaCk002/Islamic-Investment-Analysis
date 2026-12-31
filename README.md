@@ -14,9 +14,9 @@ Data cleaning and financial analysis portfolio — Python/Pandas & SQL, applied 
 - **Portfolio 11** — Sharia investment screening tool applying AAOIFI criteria (debt ratio, non-compliant income, liquidity, business activity)
 - **Portfolio 12** — Portfolio weighting algorithm: ranks Sharia-compliant companies by safety margin, volatility, and profitability
 - **Portfolio 13** — Automated archiving system for 559 quotation sheets: dynamic label-based extraction and duplicate detection (26 duplicates and 72 non-standard sheets found). Practice project built on files from a publicly posted   freelance task; the files are not republished.
-- **Portfolio 15** — Procurement tracking (tenders + contracts): deduplication, merge on reference number, executive report sheet. Practice project modeled on a publicly posted freelance task; data not published.
 - **Portfolio 14** — Retail Sales Analytics System (SQL + Python): relational database (4 tables, ~3,700 records) answering real business questions via CTEs and Window Functions (LAG, RANK, PARTITION BY)
-- **Portfolio 16** — End-to-end Sharia screening and risk tool: AAOIFI SS21 ratios from SEC 10-K data, margin of safety, merged with price risk (volatility, max drawdown) and ranked by ROE, P/E, margin and volatility (`P([see folder](Portfolio%2016))`)
+- **Portfolio 15** — Procurement tracking (tenders + contracts): deduplication, merge on reference number, executive report sheet. Practice project modeled on a publicly posted freelance task; data not published.
+- **Portfolio 16** — End-to-end Sharia screening and risk tool: AAOIFI SS21 ratios from SEC 10-K data, margin of safety, merged with price risk (volatility, max drawdown) and ranked by ROE, P/E, margin and volatility ([see folder](Portfolio%2016))
 
 ## Skills Demonstrated
 
