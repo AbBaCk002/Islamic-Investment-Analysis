@@ -20,7 +20,7 @@ Data cleaning and financial analysis portfolio — Python/Pandas & SQL, applied 
 
 ## Skills Demonstrated
 
-**SQL:** CTEs, Window Functions (LAG, RANK, PARTITION BY), multi-table JOINs, aggregate queries
-**Python/Pandas:** merge, groupby (single and multi-column), pivot_table, apply(), data cleaning (duplicates, missing values, inconsistent formatting)
-**Other tools:** sqlite3, pdfplumber, matplotlib, multi-sheet Excel export (openpyxl)
-**Domain knowledge:** Islamic finance screening (AAOIFI criteria), financial ratios (P/E, ROE, Dividend Yield, Volatility)
+- **SQL:** CTEs, Window Functions (LAG, RANK, PARTITION BY), multi-table JOINs, aggregate queries
+- **Python/Pandas:** merge, groupby (single and multi-column), pivot_table, apply(), rank(), data cleaning (duplicates, missing values, inconsistent formatting)
+- **Other tools:** sqlite3, pdfplumber, matplotlib, multi-sheet Excel export (openpyxl)
+- **Domain knowledge:** Islamic finance screening (AAOIFI criteria), financial ratios (P/E, ROE, Dividend Yield, Volatility)
